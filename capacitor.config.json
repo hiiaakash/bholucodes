@@ -1,0 +1,13 @@
+{
+  "appId": "com.bholucodes.app",
+  "appName": "BholuCodes",
+  "webDir": "www",
+  "android": {
+    "allowMixedContent": false
+  },
+  "plugins": {
+    "SystemBars": {
+      "insetsHandling": "css"
+    }
+  }
+}
